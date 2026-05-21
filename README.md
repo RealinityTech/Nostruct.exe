@@ -12,3 +12,10 @@ The harmful varient will overwrite the MBR and disable task manager and crash th
 This is malware IDKDUDE is not held responsible for any damages caused by this application
 This was made for educational and entertainment purposes do not use it for any malicious purposes
 Also the GDI effects are in a random sequence
+<img width="1584" height="848" alt="image" src="https://github.com/user-attachments/assets/c2555997-fd11-4c7f-851f-1130f6e6eb94" />
+<img width="1595" height="842" alt="image" src="https://github.com/user-attachments/assets/b4ed65ba-a609-4ff5-a2b3-5e5ecc7b3439" />
+<img width="1585" height="845" alt="image" src="https://github.com/user-attachments/assets/21a8c494-67e5-475e-9be7-2affda8d2b8c" />
+<img width="1588" height="845" alt="image" src="https://github.com/user-attachments/assets/c504020d-6d7b-4c6e-b4b3-0e462d3cf134" />
+<img width="647" height="331" alt="image" src="https://github.com/user-attachments/assets/c3dcea12-88a2-4876-97b4-be650a3372ab" />
+
+
