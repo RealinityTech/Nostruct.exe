@@ -6,6 +6,7 @@
 ╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝  ╚═════╝   ╚═╝   
 
 Nostruct made in C# | you need .net 3.5
+Update: Aesthetic update and bootloader update
 Do not run it on your main machine let alone any laptop as it can lead to an unbootable Pc
 The GDI only varient doesnt harm your Os but a vm is advised
 The harmful varient will overwrite the MBR and disable task manager and crash the Os
